@@ -79,6 +79,13 @@
       "note": "韓国"
     },
     {
+      "code": "AIQ",
+      "callsign": "Thai asia",
+      "name_en": "Thai Airasia",
+      "name_ja": "タイ・エアアジア",
+      "note": "タイ"
+    },
+    {
       "code": "AIZ",
       "callsign": "Arkia",
       "name_en": "Arkia Israeli Airlines",
@@ -210,6 +217,13 @@
       "name_en": "Biman Bangladesh airlines",
       "name_ja": "ビーマンバングラデシュ航空",
       "note": "バングラデシュ"
+    },
+    {
+      "code": "BKP",
+      "callsign": "Bangkok Air",
+      "name_en": "Bangkok airways",
+      "name_ja": "バンコク・エアウェイズ",
+      "note": "タイ"
     },
     {
       "code": "BOX",
@@ -471,6 +485,13 @@
       "note": "アメリカ"
     },
     {
+      "code": "FFM",
+      "callsign": "Firefly",
+      "name_en": "Flyfirefly",
+      "name_ja": "フライ・ファイヤーフライ",
+      "note": "マレーシア"
+    },
+    {
       "code": "FIN",
       "callsign": "Finnair",
       "name_en": "Finnair",
@@ -520,6 +541,13 @@
       "note": "香港"
     },
     {
+      "code": "HHN",
+      "callsign": "Rooster",
+      "name_en": "Hahn Airlines",
+      "name_ja": "ハーン航空",
+      "note": "ドイツ"
+    },
+    {
       "code": "HKC",
       "callsign": "Mascot",
       "name_en": "Hong kong air cargo",
@@ -567,6 +595,13 @@
       "name_en": "Cargolux Italia",
       "name_ja": "カーゴルックス・イタリア",
       "note": "イタリア"
+    },
+    {
+      "code": "IGO",
+      "callsign": "Ifly",
+      "name_en": "Indigo",
+      "name_ja": "インディゴ",
+      "note": "インド"
     },
     {
       "code": "ITY",
@@ -639,6 +674,13 @@
       "note": "韓国"
     },
     {
+      "code": "KHV",
+      "callsign": "Cambodia air",
+      "name_en": "Cambodia Angkor Air",
+      "name_ja": "カンボジア・アンコール航空",
+      "note": ""
+    },
+    {
       "code": "KLM",
       "callsign": "KLM",
       "name_en": "KLM Royal Dutch Airlines",
@@ -651,6 +693,13 @@
       "name_en": "Air Astana",
       "name_ja": "エアアスタナ",
       "note": "カザフスタン"
+    },
+    {
+      "code": "LAN",
+      "callsign": "Lan Chile",
+      "name_en": "Latam Airlines",
+      "name_ja": "LATAMチリ",
+      "note": "チリ"
     },
     {
       "code": "LOT",
@@ -688,10 +737,24 @@
       "note": "モンゴル"
     },
     {
+      "code": "MNG",
+      "callsign": "Aero Mongolia",
+      "name_en": "Aero Mongolia",
+      "name_ja": "アエロモンゴリア航空",
+      "note": ""
+    },
+    {
       "code": "MSR",
       "callsign": "Egyptair",
       "name_en": "Egyptair",
       "name_ja": "エジプト航空",
+      "note": ""
+    },
+    {
+      "code": "MXD",
+      "callsign": "Malindo",
+      "name_en": "Batik Air Malaysia",
+      "name_ja": "バティック・エア・マレーシア",
       "note": ""
     },
     {
@@ -707,6 +770,13 @@
       "name_en": "Hokkaido air system",
       "name_ja": "北海道エアシステム",
       "note": ""
+    },
+    {
+      "code": "OKA",
+      "callsign": "Okay jet",
+      "name_en": "Okay Airways",
+      "name_ja": "奥凱航空",
+      "note": "中国"
     },
     {
       "code": "ORC",
@@ -742,13 +812,6 @@
       "name_en": "Parata Air",
       "name_ja": "パラタ航空",
       "note": "韓国"
-    },
-    {
-      "code": "OKA",
-      "callsign": "Okay Air",
-      "name_en": "OKay Airways",
-      "name_ja": "奥凱航空",
-      "note": "中国"
     },
     {
       "code": "QDA",
@@ -825,6 +888,13 @@
       "callsign": "Singapore",
       "name_en": "Singapore Airlines",
       "name_ja": "シンガポール航空",
+      "note": ""
+    },
+    {
+      "code": "SJO",
+      "callsign": "Jey spring",
+      "name_en": "Spring Airlines Japan",
+      "name_ja": "スプリング・ジャパン",
       "note": ""
     },
     {
@@ -973,6 +1043,13 @@
       "name_en": "Vistajet",
       "name_ja": "ビスタジェット",
       "note": "マルタ"
+    },
+    {
+      "code": "VIR",
+      "callsign": "Virgin",
+      "name_en": "Virgin Atlantic Airways",
+      "name_ja": "ヴァージン・アトランティック航空",
+      "note": "イギリス"
     },
     {
       "code": "VOZ",
