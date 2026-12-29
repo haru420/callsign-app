@@ -744,6 +744,13 @@
       "note": "韓国"
     },
     {
+      "code": "OKA",
+      "callsign": "Okay Air",
+      "name_en": "OKay Airways",
+      "name_ja": "奥凱航空",
+      "note": "中国"
+    },
+    {
       "code": "QDA",
       "callsign": "Sky Legend",
       "name_en": "Qingdao Airlines",
